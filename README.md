@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Hi 👋, I'm Mehmet Zeki Özkaplan
+# Hi 👋, I'm Mehmet Zeki
 
 ### A passionate C++ developer
 
