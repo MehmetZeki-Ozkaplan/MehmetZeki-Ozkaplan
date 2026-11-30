@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi 👋, I'm Mehmet Zeki
 
 ### A passionate C++ developer
