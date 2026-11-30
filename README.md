@@ -1,11 +1,5 @@
 # Hi 👋, I'm Mehmet Zeki
 
-### A passionate C++ developer
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=MehmetZeki-Ozkaplan&label=Profile views&color=0e75b6&style=flat" alt="MehmetZeki-Ozkaplan" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=MehmetZeki-Ozkaplan" alt="MehmetZeki-Ozkaplan" /></a> </p>
-
 - 🔭 I'm currently working on **Developing software projects focused on network technologies, cybersecurity, and mobile application development.**
 
 - 🌱 I'm currently learning **Advanced Python, Django, network protocols, cybersecurity, and mobile application development.**
