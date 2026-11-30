@@ -31,4 +31,4 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=MehmetZeki-Ozkaplan&show_icons=true&locale=en" alt="MehmetZeki-Ozkaplan" /></p>
 
-![snake gif](https://github.com/MehmetZeki-Ozkaplan/MehmetZeki-Ozkaplan/blob/output/github-contribution-grid-snake.gif)
+![snake gif](https://raw.githubusercontent.com/MehmetZeki-Ozkaplan/MehmetZeki-Ozkaplan/output/github-contribution-grid-snake.gif)
