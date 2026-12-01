@@ -52,7 +52,6 @@
 ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
 ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
 
-  <summary><h2>📸 My Latest YouTube Videos</h2></summary>
 
 
 <!-- BEGIN MEDIUM-ARTICLES -->
