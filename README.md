@@ -8,7 +8,7 @@
 <img src="https://github.com/MehmetZeki-Ozkaplan/MehmetZeki-Ozkaplan/blob/main/giphy-1852252014.gif?raw=true" alt="Coding" width=400 height=400 align="right">
 
 
-<h3 align="left">&nbsp; A passionate Web3 developer from Türkiye</h3>
+<h3 align="left">&nbsp; A passionate Computer Engineer from Türkiye</h3>
 
 - 🔭 I’m currently working on **Flutter**
 
